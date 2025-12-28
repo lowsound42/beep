@@ -38,6 +38,7 @@ func initConfig() InitConfig {
 		logger.Error("Error connecting to database")
 		os.Exit(1)
 	}
+
 	appDB := &dal.DB{
 		Pool: dbPool,
 	}
